@@ -1,0 +1,268 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #fff6e9, #e6f7ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* กล่องหลัก */
+.container{
+    width: 650px;
+    background: #ffffff;
+    padding:45px;
+    border-radius:22px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.08);
+}
+
+/* หัวข้อ */
+h1{
+    text-align:center;
+    color:#008ecf;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+h2{
+    margin-top:30px;
+    margin-bottom:15px;
+    color:#0077b6;
+}
+
+/* เส้นคั่น */
+hr{
+    margin:30px 0;
+    border:none;
+    height:1px;
+    background:#d6efff;
+}
+
+/* label */
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:500;
+    color:#444;
+}
+
+/* input และ select */
+input, select{
+    width:100%;
+    padding:13px 15px;
+    margin-bottom:18px;
+    border-radius:14px;
+    border:1px solid #d9f0fb;
+    background:#f9fdff;
+    font-size:15px;
+    transition:0.25s;
+}
+
+input:focus, select:focus{
+    outline:none;
+    border-color:#00b4d8;
+    box-shadow:0 0 0 3px rgba(0,180,216,0.2);
+}
+
+/* ปุ่ม */
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:15px;
+    background: linear-gradient(90deg,#00b4d8,#4cc9f0);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.25s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(0,180,216,0.3);
+}
+
+/* ตาราง */
+table{
+    width:100%;
+    margin-top:15px;
+    border-collapse:collapse;
+    background:#f9fdff;
+    border-radius:14px;
+    overflow:hidden;
+}
+
+table th{
+    background:#4cc9f0;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #e6f7ff;
+}
+
+table tr:hover{
+    background:#e6f7ff;
+}
+/* textarea (อาการปัจจุบัน) */
+textarea{
+    width:100%;
+    padding:13px 15px;
+    margin-bottom:18px;
+    border-radius:14px;
+    border:1px solid #d9f0fb;
+    background:#f9fdff;
+    font-size:15px;
+    transition:0.25s;
+    min-height:120px;
+    resize:vertical;
+}
+
+textarea:focus{
+    outline:none;
+    border-color:#00b4d8;
+    box-shadow:0 0 0 3px rgba(0,180,216,0.2);
+
+
+/* ทำให้ container ขยายได้ */
+.container{
+    margin:40px auto;
+}
+
+/* ลิงก์ */
+a{
+    text-decoration:none;
+    color:#008ecf;
+    font-weight:500;
+    transition:0.2s;
+}
+
+a:hover{
+    color:#00b4d8;
+}
+
+/* ปุ่มลิงก์เล็ก */
+.btn-link{
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:10px;
+    background:#e6f7ff;
+    color:#0077b6;
+    font-size:14px;
+}
+
+.btn-link:hover{
+    background:#d6efff;
+}
+
+/* Badge สถานะ */
+.badge{
+    padding:6px 10px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:500;
+    color:white;
+}
+
+.badge-wait{
+    background:#ffb703;
+}
+
+.badge-check{
+    background:#00b4d8;
+}
+
+.badge-paid{
+    background:#2a9d8f;
+}
+
+/* ตาราง responsive */
+.table-wrapper{
+    overflow-x:auto;
+}
+
+/* ข้อความแจ้งเตือน */
+.success{
+    padding:10px;
+    background:#e6fff5;
+    color:#2a9d8f;
+    border-radius:10px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+.error{
+    padding:10px;
+    background:#ffe6e6;
+    color:#d00000;
+    border-radius:10px;
+    margin-bottom:15px;
+    text-align:center;
+}
+.link-doctor{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#2563eb;
+    color:white;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+.link-doctor:hover{
+    background:#1d4ed8;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.input-text{
+    width:100%;
+    padding:8px;
+}
+
+.btn-primary{
+    background:#3498db;
+    color:white;
+    padding:8px 16px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn-primary:hover{
+    background:#2980b9;
+}
+
+.btn-secondary{
+    background:#7f8c8d;
+    color:white;
+    padding:8px 14px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn-secondary:hover{
+    background:#616a6b;
+}
+}
